@@ -1,0 +1,16 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# local data / scratch
+data/
+backups/
+*.dump
+*.sql.gz
+
+# python test venv
+.venv/
+__pycache__/
+
+.DS_Store
